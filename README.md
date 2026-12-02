@@ -13,10 +13,9 @@ Telkom University
 
 | No. | NIM | Nama | Kontribusi |
 |---|---|---|---|
-| 1 | [NIM] | [Nama Anggota 1] | [Kontribusi] |
-| 2 | [NIM] | [Nama Anggota 2] | [Kontribusi] |
-| 3 | [NIM] | [Nama Anggota 3] | [Kontribusi] |
-| 4 | [NIM] | [Nama Anggota 4] | [Kontribusi] |
+| 1 | 108082500009 | Haditya Muyassar Rizki | [Kontribusi] |
+| 2 | 108082500011 | Felix Theo Philus Hutasoit	 | [Kontribusi] |
+| 3 | 1080825000 | Muh Faqri Mukaffi | [Kontribusi] |
 
 ## 3. Deskripsi Studi Kasus
 
