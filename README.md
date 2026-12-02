@@ -39,4 +39,12 @@ Hasil pengurutan:
 
 ### A. Insertion Sort Iteratif
 
+<p align="center">
+  <img src="Insertion Sort Iteratif.jpeg" alt="Deskripsi Gambar" width="500">
+</p>
+
 ### B. Insertion Sort Rekursif
+
+<p align="center">
+  <img src="Insertion Sort Rekursif.jpeg" alt="Deskripsi Gambar" width="500">
+</p>
