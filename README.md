@@ -71,41 +71,17 @@ Hasil pengurutan:
 
 Insertion Sort iteratif melakukan pengurutan menggunakan perulangan. Setiap elemen dibandingkan dengan elemen sebelumnya, kemudian dipindahkan hingga ditemukan posisi yang tepat.
 
-```python
-def insertion_sort_iteratif(arr):
-    for i in range(1, len(arr)):
-        key = arr[i]
-        j = i - 1
-
-        while j >= 0 and arr[j] > key:
-            arr[j + 1] = arr[j]
-            j -= 1
-
-        arr[j + 1] = key
-
-    return arr
-```
+<p align="center">
+  <img src="Kode Iteratif" alt="Deskripsi Gambar" width="500">
+</p>
 
 ### B. Insertion Sort Rekursif
 
 Insertion Sort rekursif melakukan pengurutan dengan memanggil fungsi itu sendiri. Algoritma terlebih dahulu mengurutkan bagian array sebelumnya, kemudian menyisipkan elemen terakhir ke posisi yang sesuai.
 
-```python
-def insertion_sort_rekursif(arr, n):
-    if n <= 1:
-        return
-
-    insertion_sort_rekursif(arr, n - 1)
-
-    key = arr[n - 1]
-    j = n - 2
-
-    while j >= 0 and arr[j] > key:
-        arr[j + 1] = arr[j]
-        j -= 1
-
-    arr[j + 1] = key
-```
+<p align="center">
+  <img src="Kode Rekursif" alt="Deskripsi Gambar" width="500">
+</p>
 
 ## 6. Pengujian Running Time
 
