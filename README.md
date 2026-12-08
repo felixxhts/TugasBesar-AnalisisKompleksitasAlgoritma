@@ -147,15 +147,21 @@ Grafik digunakan untuk memperlihatkan perubahan waktu eksekusi ketika ukuran inp
 
 ### A. Grafik Best Case
 
-![Grafik Best Case](grafik/grafik_best_case.png)
+<p align="center">
+  <img src="Base Case Grafik.png" alt="Deskripsi Gambar" width="500">
+</p>
 
 ### B. Grafik Average Case
 
-![Grafik Average Case](grafik/grafik_average_case.png)
+<p align="center">
+  <img src="Acak Case Grafik.png" alt="Deskripsi Gambar" width="500">
+</p>
 
 ### C. Grafik Worst Case
 
-![Grafik Worst Case](grafik/grafik_worst_case.png)
+<p align="center">
+  <img src="Worst Case Grafik.png" alt="Deskripsi Gambar" width="500">
+</p>
 
 *Catatan: Grafik diperoleh dari hasil pengujian program menggunakan Matplotlib.*
 
