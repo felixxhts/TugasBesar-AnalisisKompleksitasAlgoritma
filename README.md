@@ -44,7 +44,7 @@ Hasil pengurutan:
 ### A. Base Case Insertion Sort Iteratif
 
 <p align="center">
-  <img src="Insertion Sort Iteratif.jpeg" alt="Deskripsi Gambar" width="500">
+  <img src="Base Case Iteratif.jpeg" alt="Deskripsi Gambar" width="500">
 </p>
 
 ### B. Worst Case Insertion Sort Iteratif
