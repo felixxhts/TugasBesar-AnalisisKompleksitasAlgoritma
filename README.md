@@ -50,19 +50,19 @@ Hasil pengurutan:
 ### B. Worst Case Insertion Sort Iteratif
 
 <p align="center">
-  <img src="Insertion Sort Iteratif.jpeg" alt="Deskripsi Gambar" width="500">
+  <img src="Worst Case Iteratif.jpeg" alt="Deskripsi Gambar" width="500">
 </p>
 
 ### A. Base Case Insertion Sort Rekursif
 
 <p align="center">
-  <img src="Insertion Sort Rekursif.jpeg" alt="Deskripsi Gambar" width="500">
+  <img src="Base Case Rekursif.jpeg" alt="Deskripsi Gambar" width="500">
 </p>
 
 ### B. Worst Case Insertion Sort Rekursif
 
 <p align="center">
-  <img src="Insertion Sort Rekursif.jpeg" alt="Deskripsi Gambar" width="500">
+  <img src="Worst Case Rekursif.jpeg" alt="Deskripsi Gambar" width="500">
 </p>
 
 ## 5. Algoritma yang Digunakan
