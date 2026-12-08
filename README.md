@@ -72,7 +72,7 @@ Hasil pengurutan:
 Insertion Sort iteratif melakukan pengurutan menggunakan perulangan. Setiap elemen dibandingkan dengan elemen sebelumnya, kemudian dipindahkan hingga ditemukan posisi yang tepat.
 
 <p align="center">
-  <img src="Kode Iteratif" alt="Deskripsi Gambar" width="500">
+  <img src="Kode Iteratif.jpeg" alt="Deskripsi Gambar" width="500">
 </p>
 
 ### B. Insertion Sort Rekursif
@@ -80,7 +80,7 @@ Insertion Sort iteratif melakukan pengurutan menggunakan perulangan. Setiap elem
 Insertion Sort rekursif melakukan pengurutan dengan memanggil fungsi itu sendiri. Algoritma terlebih dahulu mengurutkan bagian array sebelumnya, kemudian menyisipkan elemen terakhir ke posisi yang sesuai.
 
 <p align="center">
-  <img src="Kode Rekursif" alt="Deskripsi Gambar" width="500">
+  <img src="Kode Rekursif.jpeg" alt="Deskripsi Gambar" width="500">
 </p>
 
 ## 6. Pengujian Running Time
