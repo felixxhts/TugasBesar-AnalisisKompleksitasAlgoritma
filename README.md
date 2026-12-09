@@ -325,3 +325,27 @@ Maka:
 T(n) = T(1) + 1 + 2 + ... + (n-1)
      = 1 + n(n-1)/2
 ```       
+
+## 9. Perbandingan Teori dan Hasil Pengujian
+
+| Kondisi | Iteratif | Rekursif | Pola pada Pengujian |
+|---|---|---|---|
+| Best Case | O(n) | O(n) | Waktu naik hampir linear |
+| Average Case | O(n²) | O(n²) | Waktu naik mengikuti pola kuadratik |
+| Worst Case | O(n²) | O(n²) | Waktu naik paling tajam di antara ketiganya |
+
+Ketika n digandakan, waktu eksekusi pada average dan worst case naik sekitar
+empat kali lipat, yang sesuai dengan kompleksitas O(n²). Pada best case,
+kenaikannya sekitar dua kali lipat, sesuai dengan O(n).
+
+## 10. Kesimpulan
+
+1. Insertion Sort iteratif dan rekursif memiliki kompleksitas waktu yang sama,
+   yaitu O(n) pada best case serta O(n²) pada average dan worst case.
+2. Pada best case, versi iteratif cenderung lebih cepat karena tidak memiliki
+   overhead pemanggilan fungsi rekursif.
+3. Pada average dan worst case, perbedaan waktu kedua versi tidak signifikan
+   karena operasi dominannya sama.
+4. Versi rekursif juga membutuhkan ruang tambahan untuk call stack sebesar
+   O(n), sedangkan versi iteratif hanya O(1).
+5. Hasil pengujian sesuai dengan analisis teoritis.
