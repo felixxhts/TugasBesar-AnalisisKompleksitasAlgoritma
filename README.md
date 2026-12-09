@@ -211,6 +211,49 @@ Setiap skenario pengujian dilakukan sebanyak lima kali. Waktu eksekusi yang dipe
 | 4.000 | 0.443704 | 0.446852 |
 | 8.000 | 1.829444 | 1.668403 |
 
+### F. Lingkungan dan Metode Pengujian
+
+- Bahasa pemrograman: Python.
+- Pengukuran waktu menggunakan fungsi pencatat waktu bawaan Python.
+- Grafik dibuat menggunakan pustaka Matplotlib.
+- Setiap pengujian dijalankan lima kali, lalu diambil nilai rata-ratanya untuk
+  mengurangi pengaruh fluktuasi sistem.
+- Data best case dibuat dengan urutan naik, worst case dengan urutan turun,
+  dan average case dengan urutan acak.
+
+### G. Analisis Hasil Pengujian
+
+**Best case.** Waktu eksekusi sangat kecil, yaitu di bawah satu milidetik
+bahkan pada n = 8.000. Versi iteratif lebih cepat daripada rekursif pada
+semua ukuran input. Pada n = 8.000, versi rekursif membutuhkan sekitar
+0,0023 detik, sedangkan iteratif sekitar 0,0006 detik. Selisih ini wajar
+karena versi rekursif menanggung biaya pemanggilan fungsi sebanyak n kali.
+
+**Average case.** Waktu eksekusi naik jauh lebih tajam dibanding best case.
+Pada n = 8.000, iteratif membutuhkan sekitar 0,99 detik dan rekursif sekitar
+0,93 detik. Pada n = 1.000 dan n = 8.000 versi rekursif tercatat sedikit
+lebih cepat. Selisih sekecil ini kemungkinan besar berasal dari variasi
+data acak dan kondisi sistem, bukan keunggulan algoritma.
+
+**Worst case.** Waktu eksekusi paling besar di antara ketiga skenario.
+Pada n = 8.000, iteratif membutuhkan sekitar 1,83 detik dan rekursif
+sekitar 1,67 detik. Nilai ini sekitar dua kali lipat dari average case,
+sesuai teori bahwa worst case melakukan sekitar n(n-1)/2 pergeseran,
+sedangkan average case sekitar setengahnya.
+
+### H. Pengaruh Penggandaan Ukuran Input
+
+Contoh pada worst case versi iteratif:
+
+| Perubahan n | Waktu Sebelum (detik) | Waktu Sesudah (detik) | Rasio |
+|---|---|---|---|
+| 500 ke 1.000 | 0.006903 | 0.027219 | sekitar 3,9x |
+| 1.000 ke 2.000 | 0.027219 | 0.106399 | sekitar 3,9x |
+| 2.000 ke 4.000 | 0.106399 | 0.443704 | sekitar 4,2x |
+| 4.000 ke 8.000 | 0.443704 | 1.829444 | sekitar 4,1x |
+
+Rasio yang konsisten mendekati 4 menunjukkan pola kuadratik, karena jika
+n menjadi 2n maka n² menjadi 4n².
 ------
 
 ## 7. Grafik Hasil Pengujian
