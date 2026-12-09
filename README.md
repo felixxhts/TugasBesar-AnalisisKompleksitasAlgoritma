@@ -1,7 +1,7 @@
 # Tugas Besar-Analisis Kompleksitas Algoritma
 
 ## Studi Kasus: Mengurutkan Antrean Tiket
-
+ 
 **Kelompok:** Blaugrana  
 **Mata Kuliah:** Analisis Kompleksitas Algoritma  
 **Kelas:** SS1SE-08-REG-01  
