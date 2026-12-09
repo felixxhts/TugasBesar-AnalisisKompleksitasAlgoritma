@@ -278,48 +278,6 @@ Sehingga:
 T(n) = O(n)
 ```
 
-**2. Worst Case**
-
-Worst case terjadi ketika data tersusun secara terbalik.
-
-Contoh:
-
-```text
-[5, 4, 3, 2, 1]
-```
-
-Setiap pemanggilan rekursif membutuhkan pergeseran elemen sebanyak jumlah elemen sebelumnya.
-
-Persamaan rekurens:
-
-```text
-T(1) = 1
-T(n) = T(n-1) + (n-1)
-```
-
-Substitusi:
-
-```text
-T(n) = T(n-1) + (n-1)
-     = T(n-2) + (n-2) + (n-1)
-     = T(n-3) + (n-3) + (n-2) + (n-1)
-     = T(n-k) + (n-k) + ... + (n-1)
-```
-
-Ketika mencapai kondisi dasar:
-
-```text
-n-k = 1
-k = n-1
-```
-
-Maka:
-
-```text
-T(n) = T(1) + 1 + 2 + ... + (n-1)
-     = 1 + n(n-1)/2
-```
-
 Sehingga:
 
 ```text
