@@ -10,7 +10,7 @@
 
 **Analisis Kompleksitas Algoritma Insertion Sort Iteratif dan Rekursif pada Pengurutan Antrean Tiket**
 
-Tugas Besar Analisis Kompleksitas Algoritma  
+Tugas Besar Mata Kuliah Analisis Kompleksitas Algoritma  
 Telkom University
 
 ## 2. Anggota Kelompok
