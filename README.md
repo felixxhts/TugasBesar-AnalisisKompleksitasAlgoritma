@@ -93,6 +93,16 @@ Insertion Sort rekursif melakukan pengurutan dengan memanggil fungsi itu sendiri
   <img src="Kode Rekursif.jpeg" alt="Deskripsi Gambar" width="500">
 </p>
 
+### Perbandingan Mekanisme Implementasi
+
+Meskipun kedua implementasi menggunakan prinsip dasar Insertion Sort, terdapat perbedaan dalam mekanisme pengendalian proses pengurutan. Pada implementasi iteratif, proses pengulangan dikendalikan secara langsung melalui struktur perulangan. Hal ini membuat alur program lebih sederhana untuk ditelusuri karena setiap tahap pengurutan berlangsung secara berurutan dalam satu fungsi.
+
+Pada implementasi rekursif, proses pengurutan dibagi menjadi beberapa tahapan yang saling berhubungan melalui pemanggilan fungsi. Setiap pemanggilan bertanggung jawab untuk mengurutkan bagian array yang lebih kecil hingga mencapai kondisi dasar. Setelah itu, fungsi kembali secara bertahap untuk menyelesaikan proses penyisipan elemen.
+
+Perbedaan tersebut tidak mengubah prinsip dasar pengurutan yang digunakan. Kedua pendekatan tetap melakukan perbandingan dan pemindahan elemen untuk menghasilkan array yang terurut. Perbedaan utamanya terletak pada cara program mengelola pengulangan dan menyimpan informasi selama proses berlangsung.
+
+Dari segi implementasi, pendekatan iteratif cenderung lebih hemat penggunaan memori tambahan karena tidak membutuhkan call stack untuk menyimpan setiap pemanggilan fungsi. Sebaliknya, pendekatan rekursif membutuhkan ruang tambahan seiring bertambahnya jumlah pemanggilan fungsi. Hal ini menjadi salah satu aspek penting dalam membandingkan efisiensi kedua pendekatan.
+
 ## 6. Pengujian Running Time
 
 Pengujian dilakukan untuk membandingkan waktu eksekusi algoritma Insertion Sort iteratif dan rekursif berdasarkan ukuran input dan kondisi data.
