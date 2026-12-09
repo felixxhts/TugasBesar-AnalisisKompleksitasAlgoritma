@@ -165,7 +165,7 @@ Grafik digunakan untuk memperlihatkan perubahan waktu eksekusi ketika ukuran inp
 
 *Catatan: Grafik diperoleh dari hasil pengujian program menggunakan Matplotlib.*
 
----
+-----
 
 ## 8. Analisis Kompleksitas Algoritma
 
