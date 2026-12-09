@@ -19,7 +19,7 @@ Telkom University
 |---|---|---|---|
 | 1 | 108082500009 | Haditya Muyassar Rizki | [Kontribusi] |
 | 2 | 108082500011 | Felix Theo Philus Hutasoit	 | [Kontribusi] |
-| 3 | 1080825000 | Muh Faqri Mukaffi | [Kontribusi] |
+| 3 | 108082530002 | Muh Faqri Mukaffi | [Kontribusi] |
 
 ## 3. Deskripsi Studi Kasus
 
