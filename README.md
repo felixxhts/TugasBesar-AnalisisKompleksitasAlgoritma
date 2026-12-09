@@ -280,6 +280,16 @@ Grafik digunakan untuk memperlihatkan perubahan waktu eksekusi ketika ukuran inp
 
 *Catatan: Grafik diperoleh dari hasil pengujian program menggunakan Matplotlib.*
 
+Interpretasi Keseluruhan Grafik
+
+Berdasarkan ketiga grafik hasil pengujian, dapat diamati bahwa pertumbuhan waktu eksekusi memiliki pola yang berbeda sesuai dengan kondisi awal data. Grafik best case menunjukkan pertumbuhan yang relatif landai, sedangkan grafik average case dan worst case menunjukkan peningkatan waktu yang jauh lebih besar ketika ukuran input bertambah.
+
+Perbedaan tersebut memperlihatkan bahwa jumlah operasi yang dilakukan oleh Insertion Sort sangat dipengaruhi oleh posisi setiap elemen dalam array. Ketika elemen telah berada pada posisi yang benar, algoritma hanya membutuhkan sedikit operasi. Namun, ketika elemen berada jauh dari posisi akhirnya, proses pergeseran akan membutuhkan lebih banyak waktu.
+
+Selain itu, grafik juga dapat digunakan untuk membandingkan kecenderungan performa implementasi iteratif dan rekursif. Walaupun terdapat perbedaan waktu pada beberapa ukuran input, kedua pendekatan memperlihatkan pola pertumbuhan yang secara teoritis sama.
+
+Dengan demikian, grafik tidak hanya berfungsi sebagai visualisasi hasil pengujian, tetapi juga menjadi salah satu bentuk pembuktian empiris terhadap analisis kompleksitas algoritma yang telah dilakukan sebelumnya.
+
 -----
 
 ## 8. Analisis Kompleksitas Algoritma
