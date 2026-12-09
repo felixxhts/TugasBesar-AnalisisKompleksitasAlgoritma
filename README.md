@@ -118,6 +118,43 @@ Perbedaan tersebut tidak mengubah prinsip dasar pengurutan yang digunakan. Kedua
 
 Dari segi implementasi, pendekatan iteratif cenderung lebih hemat penggunaan memori tambahan karena tidak membutuhkan call stack untuk menyimpan setiap pemanggilan fungsi. Sebaliknya, pendekatan rekursif membutuhkan ruang tambahan seiring bertambahnya jumlah pemanggilan fungsi. Hal ini menjadi salah satu aspek penting dalam membandingkan efisiensi kedua pendekatan.
 
+### Langkah Kerja Insertion Sort
+
+Secara umum, Insertion Sort bekerja dengan langkah berikut:
+
+1. Anggap elemen pertama sebagai bagian array yang sudah terurut.
+2. Ambil elemen berikutnya sebagai *key*.
+3. Bandingkan *key* dengan elemen-elemen di sebelah kirinya.
+4. Geser elemen yang lebih besar dari *key* satu posisi ke kanan.
+5. Letakkan *key* pada posisi kosong yang tersisa.
+6. Ulangi langkah 2 sampai 5 hingga seluruh elemen diproses.
+
+### Contoh Penelusuran (Trace)
+
+Penelusuran pengurutan data `[5, 2, 8, 1, 4]`:
+
+| Iterasi | Key | Kondisi Array Setelah Penyisipan |
+|---|---|---|
+| Awal | - | [5, 2, 8, 1, 4] |
+| 1 | 2 | [2, 5, 8, 1, 4] |
+| 2 | 8 | [2, 5, 8, 1, 4] |
+| 3 | 1 | [1, 2, 5, 8, 4] |
+| 4 | 4 | [1, 2, 4, 5, 8] |
+
+Pada iterasi 2, nilai 8 sudah lebih besar dari 5 sehingga tidak ada
+pergeseran. Pada iterasi 3, nilai 1 harus digeser melewati tiga elemen
+(8, 5, dan 2) sebelum menempati posisi paling awal.
+
+### Karakteristik Insertion Sort
+
+| Karakteristik | Keterangan |
+|---|---|
+| Stabil | Ya, urutan elemen bernilai sama tidak berubah |
+| In-place | Ya, tidak memerlukan array tambahan |
+| Adaptif | Ya, semakin terurut data awal, semakin cepat prosesnya |
+| Kompleksitas ruang (iteratif) | O(1) |
+| Kompleksitas ruang (rekursif) | O(n) akibat call stack |
+
 ## 6. Pengujian Running Time
 
 Pengujian dilakukan untuk membandingkan waktu eksekusi algoritma Insertion Sort iteratif dan rekursif berdasarkan ukuran input dan kondisi data.
