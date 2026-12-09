@@ -75,6 +75,21 @@ Melalui perbandingan tersebut, proyek ini diharapkan dapat memberikan pemahaman 
   <img src="Worst Case Rekursif.jpeg" alt="Deskripsi Gambar" width="500">
 </p>
 
+### Penjelasan Kondisi Pengujian
+
+Gambar pada bagian ini memperlihatkan jalannya proses pengurutan pada dua
+kondisi data yang berbeda.
+
+- **Best case** adalah kondisi ketika data sudah terurut. Setiap elemen hanya
+  dibandingkan satu kali dengan elemen di sebelah kirinya. Karena elemen
+  tersebut sudah berada di posisi yang benar, tidak ada pergeseran yang terjadi.
+- **Worst case** adalah kondisi ketika data terurut terbalik. Setiap elemen yang
+  disisipkan harus dibandingkan dan digeser melewati seluruh elemen yang sudah
+  terurut di sebelah kirinya, sampai mencapai posisi paling awal.
+
+Perbedaan jumlah perbandingan dan pergeseran pada kedua kondisi inilah yang
+menyebabkan perbedaan kompleksitas waktu antara O(n) dan O(n²).
+
 ## 5. Algoritma yang Digunakan
 
 ### A. Insertion Sort Iteratif
