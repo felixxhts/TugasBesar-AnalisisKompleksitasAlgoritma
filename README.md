@@ -39,6 +39,16 @@ Hasil pengurutan:
 [1, 2, 4, 5, 8]
 ```
 
+### Analisis Permasalahan
+
+Permasalahan utama dalam studi kasus ini adalah bagaimana menyusun sejumlah data tiket yang memiliki urutan tidak beraturan menjadi data yang terstruktur berdasarkan nomor antrean. Proses pengurutan menjadi penting karena data yang tidak tersusun dapat menyulitkan pengguna dalam mengetahui urutan pelayanan dan meningkatkan kompleksitas proses pengelolaan data.
+
+Penggunaan algoritma Insertion Sort memberikan pendekatan penyelesaian masalah dengan cara menyisipkan setiap elemen ke posisi yang sesuai berdasarkan nilai yang dimiliki. Algoritma ini tidak membutuhkan struktur data tambahan yang kompleks karena proses pengurutan dapat dilakukan secara langsung pada array yang digunakan.
+
+Selain itu, studi kasus ini juga digunakan untuk melihat bagaimana perbedaan pendekatan pemrograman dapat memengaruhi performa algoritma meskipun keduanya memiliki tujuan dan mekanisme pengurutan yang sama. Pendekatan iteratif memanfaatkan perulangan, sedangkan pendekatan rekursif menggunakan pemanggilan fungsi secara berulang.
+
+Melalui perbandingan tersebut, proyek ini diharapkan dapat memberikan pemahaman mengenai hubungan antara struktur algoritma, jumlah operasi yang dilakukan, penggunaan memori, serta waktu eksekusi ketika ukuran data mengalami peningkatan.
+
 ## 4. Deskripsi Dua Algoritma
 
 ### A. Base Case Insertion Sort Iteratif
