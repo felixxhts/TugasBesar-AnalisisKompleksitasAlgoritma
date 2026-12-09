@@ -139,7 +139,7 @@ Setiap skenario pengujian dilakukan sebanyak lima kali. Waktu eksekusi yang dipe
 | 4.000 | 0.443704 | 0.446852 |
 | 8.000 | 1.829444 | 1.668403 |
 
----
+------
 
 ## 7. Grafik Hasil Pengujian
 
