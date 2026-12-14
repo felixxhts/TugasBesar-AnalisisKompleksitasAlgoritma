@@ -474,3 +474,4 @@ kenaikannya sekitar dua kali lipat, sesuai dengan O(n).
 4. Versi rekursif juga membutuhkan ruang tambahan untuk call stack sebesar
    O(n), sedangkan versi iteratif hanya O(1).
 5. Hasil pengujian sesuai dengan analisis teoritis.
+
